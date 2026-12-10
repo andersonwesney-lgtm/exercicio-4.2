@@ -42,6 +42,14 @@ O SDK pode representar listas em vários blocos de texto. O cliente utiliza o co
 
 ## Avaliação
 
+Testes locais do tratamento de respostas:
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+Seis testes passaram. A integração real foi verificada com criação de título dinâmico por MCP, consulta independente por HTTP, criação por HTTP seguida de listagem MCP completa e chamada inválida sem alteração das tarefas.
+
 Com a API no ar, ative este ambiente e rode o avaliador na raiz do repositório:
 
 ```powershell
