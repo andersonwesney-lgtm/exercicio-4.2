@@ -40,6 +40,8 @@ MCP padroniza descoberta e invocação das ferramentas; HTTP mantém o contrato 
 
 O SDK pode representar listas em vários blocos de texto. O cliente utiliza o conteúdo estruturado quando disponível e preserva todos os itens no formato textual. Isso evita mostrar somente a primeira tarefa.
 
+O servidor usa nível de log `WARNING`: execuções bem-sucedidas produzem apenas o JSON do cliente. Isso também permite a leitura por coletores que combinam stdout e stderr. Avisos e erros continuam disponíveis em stderr; falhas da API não são ocultadas.
+
 ## Avaliação
 
 Testes locais do tratamento de respostas:
